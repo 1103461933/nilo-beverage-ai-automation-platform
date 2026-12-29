@@ -1,0 +1,10 @@
+subscription_id       = "REPLACE_WITH_SUBSCRIPTION_ID"
+location              = "East US"
+resource_group_name   = "rg-nilo-automation-dev"
+vm_name               = "vm-nilo-automation-dev"
+vm_size               = "Standard_B2ms"
+admin_username        = "azureadmin"
+ssh_public_key        = "ssh-ed25519 REPLACE_WITH_PUBLIC_KEY"
+allowed_admin_cidrs   = ["REPLACE_WITH_YOUR_PUBLIC_IP/32"]
+storage_account_name  = "REPLACEWITHUNIQUESTORAGE"
+key_vault_name        = "kv-nilo-dev-REPLACE"

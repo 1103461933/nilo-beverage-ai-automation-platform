@@ -1,0 +1,12 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
